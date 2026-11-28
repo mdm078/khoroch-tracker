@@ -1,0 +1,21 @@
+# build artifacts
+out/
+gen/
+obj/
+dex/
+sources.txt
+*.apk
+
+# signing keys — never commit these
+*.jks
+*.keystore
+keystore.properties
+
+# SDK / downloaded tooling
+android.jar
+platform-*.zip
+platform35/
+
+# editor / OS noise
+.DS_Store
+*.swp
