@@ -2,6 +2,13 @@
 
 **সহজ, সম্পূর্ণ অফলাইন খরচের হিসাব রাখার অ্যাপ** — বাংলা ইন্টারফেস, কোনো ইন্টারনেট লাগে না, কোনো পারমিশন চায় না।
 
+[![Download APK](https://img.shields.io/badge/⬇_Download-Khoroch.apk-0f766e?style=for-the-badge)](https://github.com/mdm078/khoroch-tracker/releases/latest/download/Khoroch.apk)
+[![Android](https://img.shields.io/badge/Android-5.0%2B-3ddc84?style=flat-square&logo=android&logoColor=white)](https://github.com/mdm078/khoroch-tracker/releases)
+[![No permissions](https://img.shields.io/badge/permissions-0-0f766e?style=flat-square)](#-প্রাইভেসি)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
+
+<img src="docs/icon.png" width="96" alt="Khoroch icon">
+
 A tiny, fully offline expense tracker for Android with a Bangla UI.
 Zero permissions, zero dependencies, no Gradle — the APK is built by hand with
 `aapt` + `javac` + `d8` + `apksigner`.
